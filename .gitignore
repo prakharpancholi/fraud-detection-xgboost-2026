@@ -1,0 +1,26 @@
+# Virtual environments
+venv/
+venv311/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Data (too large for GitHub)
+data/
+*.csv
+
+# Outputs (regenerable)
+output/
+*.png
+*.json
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
